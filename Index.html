@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🔥Fairs Team🔥 – Club rules</title>
+  <!-- Google Font для огненного стиля -->
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Inter:opsz@14..32&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #0b0a0a;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Inter', sans-serif;
+      padding: 20px;
+      background-image: radial-gradient(circle at 20% 30%, #2d1a0e 0%, #0b0a0a 80%);
+    }
+
+    .card {
+      max-width: 820px;
+      width: 100%;
+      background: #1c1410;
+      background-image: linear-gradient(145deg, #231b16 0%, #140f0c 100%);
+      border-radius: 48px 48px 32px 32px;
+      padding: 40px 35px 45px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.8), 0 0 0 2px #bf5f2a inset, 0 0 0 4px #4d2b17 inset;
+      border: 1px solid #e07c3a;
+      transition: all 0.2s ease;
+    }
+
+    /* заголовок с огнём */
+    .club-header {
+      text-align: center;
+      margin-bottom: 28px;
+      position: relative;
+    }
+
+    .club-header h1 {
+      font-family: 'Bangers', cursive;
+      font-size: 4.2rem;
+      letter-spacing: 3px;
+      color: #ff7e2e;
+      text-shadow: 0 0 12px #ff4d00, 0 0 25px #d94f00, 0 4px 0 #7a2a00;
+      display: inline-block;
+      background: linear-gradient(180deg, #ffb347 10%, #ff5e00 90%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      transform: scale(1.02);
+      filter: drop-shadow(0 6px 6px #1f0d03);
+      line-height: 1.1;
+    }
+
+    .club-header h1::after {
+      content: "🔥";
+      font-size: 3.8rem;
+      margin-left: 8px;
+      display: inline-block;
+      -webkit-text-fill-color: initial;
+      color: #ff7e2e;
+      text-shadow: 0 0 20px #f90;
+      filter: drop-shadow(0 0 6px #ff4500);
+    }
+
+    .club-header .subhead {
+      font-family: 'Bangers', cursive;
+      font-size: 2rem;
+      letter-spacing: 6px;
+      color: #f5b17b;
+      text-shadow: 0 2px 0 #772f0a, 0 0 20px #ff7b2b;
+      margin-top: -10px;
+      background: #281b13;
+      display: inline-block;
+      padding: 0 30px 4px;
+      border-radius: 60px;
+      border: 1px solid #c95f1e;
+      box-shadow: inset 0 2px 4px #e1843e;
+      backdrop-filter: blur(2px);
+    }
+
+    /* разделитель */
+    .divider {
+      width: 100%;
+      height: 4px;
+      background: linear-gradient(90deg, transparent, #de6f2b, #ff9f5b, #de6f2b, transparent);
+      margin: 18px 0 28px;
+      border-radius: 10px;
+      box-shadow: 0 0 20px #fa7d2e;
+    }
+
+    /* правила */
+    .rules-container {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .rule-item {
+      background: #1f1612;
+      border-radius: 28px;
+      padding: 18px 25px 18px 28px;
+      border-left: 6px solid #e17a31;
+      box-shadow: 0 4px 0 #0c0806, 0 8px 16px rgba(0, 0, 0, 0.6);
+      transition: 0.2s;
+      border: 1px solid #683b20;
+      border-left-width: 8px;
+    }
+
+    .rule-item:hover {
+      border-left-color: #ff9f4a;
+      background: #281e18;
+      box-shadow: 0 0 20px #ba551e33;
+    }
+
+    .rule-title {
+      font-family: 'Bangers', cursive;
+      font-size: 2.1rem;
+      letter-spacing: 0.5px;
+      color: #ffae6a;
+      text-shadow: 0 2px 0 #6e2b0a, 0 0 12px #ff7f2a;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .rule-title span {
+      background: #2f1c11;
+      padding: 0 14px;
+      border-radius: 60px;
+      font-size: 1.6rem;
+      border: 1px solid #b1581d;
+      color: #ffb57a;
+      text-shadow: 0 1px 0 #4f1d04;
+    }
+
+    .rule-description {
+      font-size: 1.25rem;
+      font-weight: 500;
+      color: #eed7c4;
+      background: #271c16;
+      padding: 14px 20px;
+      border-radius: 20px;
+      margin-top: 6px;
+      border: 1px solid #633f28;
+      box-shadow: inset 0 2px 6px #0e0805;
+      line-height: 1.5;
+      letter-spacing: 0.3px;
+      word-break: break-word;
+    }
+
+    .rule-description strong {
+      color: #ffb27a;
+      font-weight: 700;
+      text-shadow: 0 0 8px #ff7b2b;
+    }
+
+    /* особенное правило 1.4 с дополнительным стилем */
+    .rule-item.highlight {
+      border-left-color: #faaa4b;
+      background: #271e17;
+      border: 1px solid #b46528;
+      border-left-width: 8px;
+    }
+
+    .rule-item.highlight .rule-description {
+      background: #2d1f17;
+      border-color: #9f5e2b;
+    }
+
+    /* финальное предупреждение */
+    .final-warning {
+      margin-top: 34px;
+      padding: 14px 18px;
+      background: #2b1b13;
+      border-radius: 60px;
+      text-align: center;
+      font-family: 'Bangers', cursive;
+      font-size: 2rem;
+      letter-spacing: 3px;
+      color: #fccfaa;
+      text-shadow: 0 0 20px #ff6a1a, 0 2px 0 #411d09;
+      border: 2px solid #d97d3a;
+      box-shadow: 0 0 28px #d4550e55, inset 0 0 20px #f6761f33;
+      backdrop-filter: blur(4px);
+      transform: scale(1.01);
+      transition: 0.2s;
+    }
+
+    .final-warning:hover {
+      background: #37231a;
+      border-color: #f58b3e;
+      box-shadow: 0 0 40px #f6791eaa;
+      color: #ffe1c2;
+    }
+
+    /* мелкие адаптивы */
+    @media (max-width: 550px) {
+      .card {
+        padding: 24px 18px 30px;
+        border-radius: 32px;
+      }
+      .club-header h1 {
+        font-size: 2.8rem;
+      }
+      .club-header h1::after {
+        font-size: 2.6rem;
+      }
+      .club-header .subhead {
+        font-size: 1.4rem;
+        letter-spacing: 3px;
+        padding: 0 18px;
+      }
+      .rule-title {
+        font-size: 1.7rem;
+        flex-wrap: wrap;
+      }
+      .rule-description {
+        font-size: 1.05rem;
+        padding: 12px 16px;
+      }
+      .final-warning {
+        font-size: 1.4rem;
+        padding: 12px 10px;
+      }
+    }
+
+    @media (max-width: 420px) {
+      .club-header h1 {
+        font-size: 2.2rem;
+      }
+      .club-header .subhead {
+        font-size: 1.1rem;
+      }
+      .rule-title {
+        font-size: 1.4rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="club-header">
+      <h1>Fairs Team</h1>
+      <div class="subhead">⚡ Club rules ⚡</div>
+    </div>
+    <div class="divider"></div>
+
+    <div class="rules-container">
+
+      <!-- Правило 1.1 -->
+      <div class="rule-item">
+        <div class="rule-title">
+          <span>📌</span> Правило 1.1
+        </div>
+        <div class="rule-description">
+          за неактивность (3-7 дней) <strong>кик с клуба</strong>
+        </div>
+      </div>
+
+      <!-- Правило 1.2 -->
+      <div class="rule-item">
+        <div class="rule-title">
+          <span>📌</span> Правило 1.2
+        </div>
+        <div class="rule-description">
+          если вы будете материться или оскорблять кого-то в клубе — <strong>кик с клуба</strong>
+        </div>
+      </div>
+
+      <!-- Правило 1.3 -->
+      <div class="rule-item">
+        <div class="rule-title">
+          <span>📌</span> Правило 1.3
+        </div>
+        <div class="rule-description">
+          если вы будете играть с эксплоитами, читами — <strong>кик с клуба</strong>
+        </div>
+      </div>
+
+      <!-- Правило 1.4 (с особым акцентом) -->
+      <div class="rule-item highlight">
+        <div class="rule-title">
+          <span>🔥</span> Правило 1.4
+        </div>
+        <div class="rule-description">
+          нарушение любых правил Back To Brawl — <strong>кик с клуба</strong>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- финальная фраза -->
+    <div class="final-warning">
+      ⚡ пожалуйста не нарушайте правила! ⚡
+    </div>
+  </div>
+</body>
+  </html>
